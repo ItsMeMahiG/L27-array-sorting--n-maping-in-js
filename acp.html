@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <P> multiply every element in the array with 10 :D </P>
+    <button onclick="ascending()">ascending order</button>
+    <button onclick="descending()">descending order</button>
+    <p id="productval"></p>
+    <script>
+        var no = [28, 6, 228, 7762, 9, 49, 4949]
+        function myfunc(num) {
+            return num * 10;
+
+        }
+        var newa = no.map(myfunc);
+        document.getElementById("productval").innerHTML = newa
+    
+        function ascending() {
+       newa.sort(function (a, b) { return a - b });
+        document.getElementById("productval").innerHTML = newa;
+        }
+    function descending() {
+            newa.sort(function (a, b) { return b-a });
+            document.getElementById("productval").innerHTML = newa;
+    }
+    </script>
+</body>
+
+</html>
